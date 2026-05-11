@@ -1,5 +1,5 @@
 # Stage 0: Base Dependencies
-FROM node:24 AS deps
+FROM node:26 AS deps
 
 WORKDIR /app
 
